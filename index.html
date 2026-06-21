@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Livraison à domicile - Accueil</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-blue-50 text-blue-900">
+  <!-- NAVIGATION -->
+  <header class="bg-blue-600/90 text-white backdrop-blur">
+    <div class="mx-auto max-w-6xl px-4">
+      <div class="flex h-16 items-center justify-between">
+        <a href="page1_accueil.html" class="flex items-center gap-3">
+          <span class="inline-flex h-10 w-10 items-center justify-center rounded-xl bg-orange-500 text-blue-900 font-extrabold">
+            L
+          </span>
+          <span class="text-lg font-bold tracking-tight">LivraDomicile</span>
+        </a>
+
+        <nav class="hidden md:flex items-center gap-6 text-sm">
+          <a class="hover:text-emerald-500 transition-colors" href="page1_accueil.html">Accueil</a>
+          <a class="hover:text-emerald-500 transition-colors" href="page2_services.html">Services</a>
+          <a class="hover:text-emerald-500 transition-colors" href="page3_tarifs.html">Tarifs</a>
+          <a class="hover:text-emerald-500 transition-colors" href="page4_commande.html">Commander</a>
+          <a class="hover:text-emerald-500 transition-colors" href="page5_contact.html">Contact</a>
+        </nav>
+
+        <a
+          href="page4_commande.html"
+          class="inline-flex items-center gap-2 rounded-xl bg-orange-500 px-4 py-2 text-sm font-semibold text-blue-900 shadow-sm hover:opacity-95 transition-opacity"
+        >
+          <span>Commander</span>
+          <span aria-hidden="true">→</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- MAIN -->
+  <main class="mx-auto max-w-6xl px-4 py-10">
+    <section class="grid gap-8 lg:grid-cols-2 items-center">
+      <div>
+        <div class="inline-flex items-center gap-2 rounded-full border border-blue-200 bg-blue-100/40 px-4 py-2 text-xs text-blue-800/70">
+          <span class="inline-flex h-2 w-2 rounded-full bg-emerald-500"></span>
+          <span>Livraison rapide et suivie</span>
+        </div>
+
+        <h1 class="mt-4 text-4xl font-black leading-tight">
+          Votre colis, <span class="text-orange-500">livré à domicile</span> avec professionnalisme.
+        </h1>
+
+        <p class="mt-4 text-blue-800/70">
+          Courses, documents et petits colis. Un tarif clair, une exécution rapide et une confiance totale.
+        </p>
+
+        <div class="mt-6 flex flex-col sm:flex-row gap-3">
+          <a
+            href="page4_commande.html"
+            class="inline-flex justify-center items-center rounded-xl bg-orange-500 px-5 py-3 font-semibold text-blue-900 shadow hover:opacity-95 transition-opacity"
+          >
+            Estimer &amp; commander
+          </a>
+
+          <a
+            href="page3_tarifs.html"
+            class="inline-flex justify-center items-center rounded-xl border border-blue-200 px-5 py-3 font-semibold text-blue-900/70 hover:text-emerald-500 transition-colors"
+          >
+            Voir les tarifs
+          </a>
+        </div>
+
+        <div class="mt-8 grid grid-cols-1 sm:grid-cols-3 gap-4">
+          <div class="rounded-2xl border border-blue-200 bg-blue-100/40 p-4">
+            <div class="text-2xl font-black text-emerald-600">⏱</div>
+            <div class="mt-1 font-semibold">Rapide</div>
+            <div class="text-xs text-blue-800/70">Express &amp; créneaux</div>
+          </div>
+
+          <div class="rounded-2xl border border-blue-200 bg-blue-100/40 p-4">
+            <div class="text-2xl font-black text-emerald-600">🛡</div>
+            <div class="mt-1 font-semibold">Fiable</div>
+            <div class="text-xs text-blue-800/70">Suivi &amp; validation</div>
+          </div>
+
+          <div class="rounded-2xl border border-blue-200 bg-blue-100/40 p-4">
+            <div class="text-2xl font-black text-emerald-600">💬</div>
+            <div class="mt-1 font-semibold">Support</div>
+            <div class="text-xs text-blue-800/70">Réponses rapides</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Carousel -->
+      <div class="rounded-3xl border border-blue-200 bg-blue-100/40 p-4">
+        <div class="flex items-center justify-between">
+          <div>
+            <p class="text-xs uppercase tracking-wider text-blue-800/70">Photos professionnelles</p>
+            <h2 class="mt-1 text-xl font-bold text-blue-900">Livraison en action</h2>
+          </div>
+          <div class="text-xs text-blue-800/70" id="carouselCounter">1 / 5</div>
+        </div>
+
+        <div class="mt-4 relative overflow-hidden rounded-2xl">
+          <div id="carouselTrack" class="flex transition-transform duration-700 ease-in-out">
+            <figure class="min-w-full">
+              <img
+                class="h-80 w-full object-cover"
+                src="photo1.jpg"
+                alt="Livreur avec colis"
+                loading="eager"
+              />
+            </figure>
+
+            <figure class="min-w-full">
+              <img
+                class="h-80 w-full object-cover"
+                src="photo2.jpg"
+                alt="Livraison à domicile"
+                loading="lazy"
+              />
+            </figure>
+
+            <figure class="min-w-full">
+              <img
+                class="h-80 w-full object-cover"
+                src="photo3.jpg"
+                alt="Colis préparé"
+                loading="lazy"
+              />
+            </figure>
+
+            <figure class="min-w-full">
+              <img
+                class="h-80 w-full object-cover"
+                src="photo4.jpg"
+                alt="Livraison urbaine"
+                loading="lazy"
+              />
+            </figure>
+
+            <figure class="min-w-full">
+              <img
+                class="h-80 w-full object-cover"
+                src="photo5.jpg"
+                alt="Remise de colis"
+                loading="lazy"
+              />
+            </figure>
+          </div>
+
+          <button
+            type="button"
+            class="absolute left-3 top-1/2 -translate-y-1/2 rounded-full bg-blue-600/90 border border-blue-200 text-blue-50 w-11 h-11 flex items-center justify-center hover:border-emerald-500 hover:text-emerald-500 transition"
+            id="prevBtn"
+            aria-label="Image précédente"
+          >
+            ‹
+          </button>
+
+          <button
+            type="button"
+            class="absolute right-3 top-1/2 -translate-y-1/2 rounded-full bg-blue-600/90 border border-blue-200 text-blue-50 w-11 h-11 flex items-center justify-center hover:border-emerald-500 hover:text-emerald-500 transition"
+            id="nextBtn"
+            aria-label="Image suivante"
+          >
+            ›
+          </button>
+        </div>
+
+        <div class="mt-4 flex items-center justify-center gap-2" id="dots"></div>
+      </div>
+    </section>
+
+    <section class="mt-12 rounded-3xl border border-blue-200 bg-blue-100/40 p-6">
+      <div class="grid md:grid-cols-3 gap-6">
+        <div>
+          <h3 class="text-lg font-bold text-blue-900">1) Choisissez</h3>
+          <p class="mt-2 text-sm text-blue-800/70">Service standard, éco ou express selon votre urgence.</p>
+        </div>
+
+        <div>
+          <h3 class="text-lg font-bold text-blue-900">2) Estimez le prix</h3>
+          <p class="mt-2 text-sm text-blue-800/70">Calcul dynamique : distance, service et options.</p>
+        </div>
+
+        <div>
+          <h3 class="text-lg font-bold text-blue-900">3) Suivi &amp; livraison</h3>
+          <p class="mt-2 text-sm text-blue-800/70">Validation à la remise, support et confirmation.</p>
+        </div>
+      </div>
+
+      <div class="mt-6 flex flex-col sm:flex-row gap-3">
+        <a
+          href="page2_services.html"
+          class="inline-flex items-center justify-center rounded-xl border border-blue-200 px-5 py-3 font-semibold text-blue-900/70 hover:text-emerald-500 transition-colors"
+        >
+          Découvrir nos services
+        </a>
+
+        <a
+          href="page4_commande.html"
+          class="inline-flex items-center justify-center rounded-xl bg-orange-500 px-5 py-3 font-semibold text-blue-900 shadow hover:opacity-95 transition-opacity"
+        >
+          Lancer une commande
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="bg-blue-600/90 text-white">
+    <div class="mx-auto max-w-6xl px-4 py-10">
+      <div class="flex flex-col md:flex-row md:items-center md:justify-between gap-6">
+        <div class="flex items-center gap-3">
+          <span class="inline-flex h-10 w-10 items-center justify-center rounded-xl bg-orange-500 text-blue-900 font-extrabold">L</span>
+          <div>
+            <p class="font-bold">LivraDomicile</p>
+            <p class="text-sm text-white/80">Livraison à domicile • Service pro</p>
+          </div>
+        </div>
+
+        <div class="flex flex-wrap gap-x-6 gap-y-2 text-sm">
+          <a class="text-white/80 hover:text-emerald-300 transition-colors" href="page1_accueil.html">Accueil</a>
+          <a class="text-white/80 hover:text-emerald-300 transition-colors" href="page2_services.html">Services</a>
+          <a class="text-white/80 hover:text-emerald-300 transition-colors" href="page3_tarifs.html">Tarifs</a>
+          <a class="text-white/80 hover:text-emerald-300 transition-colors" href="page4_commande.html">Commander</a>
+          <a class="text-white/80 hover:text-emerald-300 transition-colors" href="page5_contact.html">Contact</a>
+        </div>
+      </div>
+
+      <div class="mt-8 flex flex-col md:flex-row md:items-center md:justify-between gap-4">
+        <p class="text-xs text-white/80">© <span id="year">2026</span> LivraDomicile. Tous droits réservés.</p>
+
+        <div class="flex items-center gap-3">
+          <span class="inline-flex items-center gap-2 rounded-full border border-blue-200/40 px-3 py-1 text-xs text-white/80">
+            <span class="inline-flex h-2 w-2 rounded-full bg-emerald-500"></span>
+            Paiement sécurisé
+          </span>
+
+          <span class="inline-flex items-center gap-2 rounded-full border border-blue-200/40 px-3 py-1 text-xs text-white/80">
+            <span class="inline-flex h-2 w-2 rounded-full bg-emerald-500"></span>
+            Livraison suivie
+          </span>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // Footer year
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // Carousel auto + manuel
+    (function () {
+      const track = document.getElementById('carouselTrack');
+      const prevBtn = document.getElementById('prevBtn');
+      const nextBtn = document.getElementById('nextBtn');
+      const dotsWrap = document.getElementById('dots');
+      const counter = document.getElementById('carouselCounter');
+
+      if (!track) return;
+
+      let index = 0;
+      const totalSlides = 5;
+      let timer = null;
+
+      function syncUI() {
+        track.style.transform = `translateX(-${index * 100}%)`;
+
+        const dots = Array.from(dotsWrap.children);
+        dots.forEach((d, i) => {
+          const active = i === index;
+          d.className = [
+            'h-2.5 w-2.5 rounded-full border transition-colors',
+            active ? 'bg-emerald-500 border-emerald-500' : 'bg-blue-50 border-blue-200'
+          ].join(' ');
+        });
+
+        counter.textContent = `${index + 1} / ${totalSlides}`;
+      }
+
+      function goTo(i, restartTimer) {
+        index = (i + totalSlides) % totalSlides;
+        syncUI();
+        if (restartTimer) restart();
+      }
+
+      prevBtn.addEventListener('click', () => goTo(index - 1, true));
+      nextBtn.addEventListener('click', () => goTo(index + 1, true));
+
+      function createDots() {
+        dotsWrap.innerHTML = '';
+        for (let i = 0; i < totalSlides; i++) {
+          const b = document.createElement('button');
+          b.type = 'button';
+          b.className = 'h-2.5 w-2.5 rounded-full border border-blue-200 transition-colors';
+          b.setAttribute('aria-label', `Aller à la photo ${i + 1}`);
+          b.addEventListener('click', () => goTo(i, true));
+          dotsWrap.appendChild(b);
+        }
+      }
+
+      function start() {
+        timer = setInterval(() => {
+          index = (index + 1) % totalSlides;
+          syncUI();
+        }, 4200);
+      }
+
+      function restart() {
+        if (timer) clearInterval(timer);
+        start();
+      }
+
+      const hoverWrap = track.closest('div.relative') || track.parentElement;
+      hoverWrap.addEventListener('mouseenter', () => {
+        if (timer) clearInterval(timer);
+      });
+      hoverWrap.addEventListener('mouseleave', () => {
+        restart();
+      });
+
+      createDots();
+      syncUI();
+      start();
+    })();
+  </script>
+
+  <!-- Bouton Flottant WhatsApp (CSS inline pur) -->
+  <a
+    href="https://wa.me/243973933234"
+    target="_blank"
+    rel="noopener"
+    aria-label="Commander via WhatsApp"
+    style="
+      position: fixed;
+      bottom: 24px;
+      right: 24px;
+      background-color: #25D366;
+      color: white;
+      border-radius: 50%;
+      width: 60px;
+      height: 60px;
+      z-index: 9999;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+    "
+  >
+    <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+      <path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946C.06 5.348 5.411 0 11.981 0c3.186.001 6.182 1.242 8.432 3.494 2.25 2.253 3.488 5.251 3.487 8.437-.005 6.557-5.356 11.907-11.929 11.907-2.013-.001-3.992-.511-5.741-1.486L0 24zm6.59-4.846c1.6.95 3.188 1.449 4.825 1.451 5.436 0 9.86-4.42 9.864-9.852.002-2.632-1.023-5.105-2.887-6.97C16.528 1.908 14.061.882 11.43.881 6.001.881 1.58 5.304 1.575 10.739c-.001 1.675.456 3.31 1.323 4.757l-.995 3.637 3.734-.979zm11.187-5.464c-.3-.149-1.77-.874-2.044-.974-.275-.1-.475-.149-.675.15-.2.299-.775.974-.95 1.174-.175.199-.35.224-.65.075-1.127-.566-1.93-1.011-2.684-2.3-.199-.342.199-.317.57-.061.332.228.65.65.65.65s.125.275-.025.575c-.15.3-1.75 4.225-1.75 4.225s-.25.575-.75.3c-.5-.275-2.15-1.05-3.075-1.875-.725-.65-1.2-1.45-1.325-1.675-.125-.225-.012-.347.1-.497.1-.135.2-.299.3-.448.1-.15.125-.25.2-.4.075-.15.037-.275-.012-.374-.05-.1-.475-1.147-.65-1.567-.17-.411-.341-.354-.475-.36l-.4-.009c-.137 0-.362.052-.55.257-.188.206-.725.707-.725 1.724 0 1.017.737 1.999.837 2.134.1.135 1.451 2.215 3.515 3.104.491.211.874.338 1.174.433.494.157.944.135 1.299.082.395-.058 1.77-.724 2.02-1.388.25-.664.25-1.233.175-1.352-.075-.119-.275-.194-.575-.343z"/>
+    </svg>
+  </a>
+</body>
+</html>
+

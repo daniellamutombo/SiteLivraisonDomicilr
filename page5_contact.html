@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ExpressLivraison - Contact</title>
+    <style>
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700;800;900&display=swap');
+body { background-color: #dbeafe; color: #1e3a8a; font-family: 'Poppins', sans-serif; margin: 0; padding: 0; min-height: 100vh; display: flex; flex-direction: column; font-size: 18px; }
+
+        nav { background-color: #1d4ed8; color: #ffffff; border-bottom: 1px solid rgba(59,130,246,0.4); padding: 16px; position: sticky; top: 0; z-index: 50; }
+        .nav-container { max-w: 1100px; margin: 0 auto; display: flex; justify-content: space-between; align-items: center; }
+        .logo { font-size: 24px; font-weight: bold; text-decoration: none; color: #f97316; }
+        .logo span { color: #10b981; }
+        .nav-links a { color: #ffffff; text-decoration: none; margin-left: 24px; font-weight: 500; transition: color 0.2s; }
+        .nav-links a:hover { color: #10b981; }
+        .active-link { color: #f97316 !important; }
+        main { flex-grow: 1; max-w: 1100px; margin: 48px auto; padding: 0 16px; width: 100%; box-sizing: border-box; }
+h1 { font-size: 32px; font-weight: 900; text-align: center; color: #1e3a8a; margin-bottom: 28px; letter-spacing: -0.02em; }
+
+        .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 48px; }
+        @media (max-w: 768px) { .grid { grid-template-columns: 1fr; gap: 32px; } }
+info-col h2 { font-size: 18px; font-weight: 800; color: #f97316; margin-top: 0; }
+        .info-col p { color: #94a3b8; line-height: 1.6; }
+        .card-info { padding: 16px; border-left: 4px solid #f97316; background-color: rgba(37,99,235,0.08); border-radius: 0 8px 8px 0; box-shadow: 0 4px 6px rgba(0,0,0,0.08); margin-bottom: 16px; }
+        .card-info-green { border-left-color: #10b981; }
+        .info-label { font-size: 13px; color: #475569; font-weight: 800; text-transform: uppercase; margin: 0; letter-spacing: 1.1px; }
+
+        .info-val { font-size: 16px; font-weight: 700; color: #0f172a; margin: 4px 0 0 0; }
+        .form-card { background-color: rgba(37,99,235,0.08); padding: 32px; border-radius: 16px; box-shadow: 0 20px 25px -5px rgba(0,0,0,0.18); border-top: 4px solid #f97316; border-left: 1px solid rgba(148,163,184,0.7); border-right: 1px solid rgba(148,163,184,0.7); border-bottom: 1px solid rgba(148,163,184,0.7); }
+        .form-card h3 { font-size: 20px; font-weight: bold; color: #0f172a; margin-top: 0; margin-bottom: 16px; }
+        input, textarea { width: 100%; border: 1px solid #94a3b8; border-radius: 10px; padding: 14px; box-sizing: border-box; margin-bottom: 18px; font-size: 16px; background-color: #ffffff; color: #0f172a; }
+
+        textarea { resize: vertical; }
+        input:focus, textarea:focus { outline: none; border-color: #f97316; }
+        input::placeholder, textarea::placeholder { color: #64748b; }
+        .btn-send { width: 100%; background-color: #f97316; color: white; font-weight: bold; border: none; padding: 14px; border-radius: 8px; font-size: 16px; cursor: pointer; transition: background 0.2s; }
+        .btn-send:hover { background-color: #ea580c; }
+        footer { background-color: #1d4ed8; color: #ffffff; text-align: center; padding: 24px 16px; border-top: 1px solid #1e293b; }
+    </style>
+</head>
+<body>
+    <nav>
+        <div class="nav-container">
+            <a href="page1_accueil.html" class="logo">Express<span>Livraison</span></a>
+            <div class="nav-links">
+                <a href="page1_accueil.html">Accueil</a>
+                <a href="page2_services.html">Services</a>
+                <a href="page3_tarifs.html">Tarifs</a>
+                <a href="page4_commande.html">Commander</a>
+                <a href="page5_contact.html" class="active-link">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <h1>Contactez-nous</h1>
+        <div class="grid">
+            <div class="info-col">
+                <h2>Support Client</h2>
+                <p>Nos coordinateurs gèrent le trafic logistique en continu et répondent à vos demandes d'acheminement.</p>
+                <div class="card-info">
+                    <p class="info-label">Ligne Urgente</p>
+                    <p class="info-val"><a href="tel:+330973933234" style="color: inherit; text-decoration: none;">09 73 93 32 34</a></p>
+                </div>
+
+                <div class="card-info card-info-green">
+                    <p class="info-label">Adresse Courriel</p>
+                    <p class="info-val">support@expresslivraison.com</p>
+                </div>
+            </div>
+            
+            <div class="form-card">
+                <h3>Envoyer un message</h3>
+                <form action="#" method="POST">
+                    <input type="email" placeholder="Adresse email de contact" required>
+                    <textarea rows="4" placeholder="Description de votre demande de livraison" required></textarea>
+                    <button type="submit" class="btn-send">Transmettre le message</button>
+                </form>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 ExpressLivraison. Tous droits réservés.</p>
+    </footer>
+</body>
+</html>
+

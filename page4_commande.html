@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ExpressLivraison - Commander</title>
+    <style>
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700;800;900&display=swap');
+body { background-color: #dbeafe; color: #1e3a8a; font-family: 'Poppins', sans-serif; margin: 0; padding: 0; min-height: 100vh; display: flex; flex-direction: column; font-size: 18px; }
+
+
+nav { background-color: #1d4ed8; color: #ffffff; border-bottom: 1px solid rgba(59,130,246,0.4); padding: 16px; position: sticky; top: 0; z-index: 50; backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px); }
+        .nav-container { max-w: 1100px; margin: 0 auto; display: flex; justify-content: space-between; align-items: center; }
+.logo { font-size: 24px; font-weight: bold; text-decoration: none; color: #f97316; }
+        .logo span { color: #10b981; }
+.nav-links a { color: #ffffff; text-decoration: none; margin-left: 24px; font-weight: 500; transition: color 0.2s; }
+        .nav-links a:hover { color: #10b981; }
+        .active-link { color: #f97316 !important; }
+main { flex-grow: 1; max-w: 600px; margin: 48px auto; padding: 0 16px; width: 100%; box-sizing: border-box; }
+.form-card { background-color: rgba(37,99,235,0.08); padding: 32px; border-radius: 16px; box-shadow: 0 20px 25px -5px rgba(0,0,0,0.15); border: 1px solid rgba(30,58,138,0.25); }
+h1 { font-size: 32px; font-weight: 800; text-align: center; color: #1e3a8a; margin-top: 0; margin-bottom: 20px; letter-spacing: -0.02em; }
+
+label { font-size: 14px; font-weight: 700; margin-bottom: 10px; display: block; color: #334155; }
+
+select, input { width: 100%; border: 1px solid #94a3b8; border-radius: 10px; padding: 14px; box-sizing: border-box; margin-bottom: 16px; font-size: 16px; background-color: #ffffff; color: #0f172a; }
+
+        select:focus, input:focus { outline: none; border-color: #f97316; }
+        select::placeholder { color: #64748b; }
+        input::placeholder { color: #64748b; }
+        .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+        @media (max-w: 600px) { .grid { grid-template-columns: 1fr; gap: 0; } }
+        .price-box { background-color: rgba(37,99,235,0.08); padding: 16px; border-radius: 8px; text-align: center; margin-bottom: 16px; border: 1px solid rgba(37,99,235,0.25); }
+        .price-label { color: #475569; font-size: 12px; font-weight: 800; text-transform: uppercase; display: block; letter-spacing: 1.1px; }
+        .price-val { font-size: 38px; font-weight: 900; color: #16a34a; }
+
+        .btn-submit { width: 100%; background-color: #f97316; color: white; font-weight: bold; border: none; padding: 14px; border-radius: 8px; font-size: 16px; cursor: pointer; transition: background 0.2s; box-shadow: 0 4px 6px rgba(249,115,22,0.2); }
+        .btn-submit:hover { background-color: #ea580c; }
+        footer { background-color: #1d4ed8; color: #ffffff; text-align: center; padding: 24px 16px; border-top: 1px solid rgba(30,41,59,1); }
+    </style>
+</head>
+<body>
+    <nav>
+        <div class="nav-container">
+            <a href="page1_accueil.html" class="logo">Express<span>Livraison</span></a>
+            <div class="nav-links">
+                <a href="page1_accueil.html">Accueil</a>
+                <a href="page2_services.html">Services</a>
+                <a href="page3_tarifs.html">Tarifs</a>
+                <a href="page4_commande.html" class="active-link">Commander</a>
+                <a href="page5_contact.html">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <div class="form-card">
+            <h1>Demande de Prise en Charge</h1>
+            <form action="#" method="POST">
+                <label>Prestation Souhaitée</label>
+<label for="service-select" style="display:none;">Prestation Souhaitée</label>
+        <select id="service-select" title="Prestation Souhaitée" aria-label="Prestation Souhaitée" onchange="updatePrice()">
+
+                    <option value="4.90">Repas Restauration (4,90 €)</option>
+                    <option value="8.90">Courses Alimentaires (8,90 €)</option>
+                    <option value="14.90">Pli Urgent / Documents (14,90 €)</option>
+                </select>
+                
+                <div class="grid">
+                    <div>
+                        <label>Adresse de Départ</label>
+                        <input type="text" placeholder="Ex: 12 Rue du Commerce" required>
+                    </div>
+                    <div>
+                        <label>Adresse d'Arrivée</label>
+                        <input type="text" placeholder="Ex: 45 Avenue des Lilas" required>
+                    </div>
+                </div>
+
+                <div class="price-box">
+                    <span class="price-label">Estimation immédiate</span>
+                    <span id="price-display" class="price-val">4,90 €</span>
+                </div>
+
+                <button type="submit" class="btn-submit">Rechercher un coursier disponible</button>
+            </form>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 ExpressLivraison. Tous droits réservés.</p>
+    </footer>
+
+    <script>
+        function updatePrice() {
+            const select = document.getElementById('service-select');
+            const display = document.getElementById('price-display');
+            display.textContent = parseFloat(select.value).toFixed(2).replace('.', ',') + " €";
+        }
+    </script>
+</body>
+</html>

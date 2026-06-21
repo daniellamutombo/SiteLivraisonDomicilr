@@ -1,0 +1,12 @@
+Charte Bleu Roi claire (fond clair, textes foncés). Objectif: remplacer tout le noir (bg-slate-900/text-slate-900/border-slate-800 etc.) par du bleu et du texte lisible.
+Palette conseillée (Tailwind):
+- background: bg-blue-50
+- surfaces: bg-blue-100/40 ou bg-white (cartes)
+- texte: text-blue-900
+- texte secondaires: text-blue-800/70
+- bordures: border-blue-200 / border-blue-300
+- header/footer: bg-blue-700/90 + text-white
+- accents vert: bg-emerald-500 (conserver)
+- buttons orange: bg-orange-500 (conserver)
+- liens: hover:text-emerald-500 (conserver)
+
